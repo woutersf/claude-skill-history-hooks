@@ -28,3 +28,8 @@ everything you typed, including pasted secrets. Do not share it.
 MIT
 
 Made by [Frederik Wouters](https://frederikwouters.be/).
+
+## More skills
+
+More Claude Code plugins and skills by the same author are in the marketplace:
+[woutersf/woutersf-marketplace](https://github.com/woutersf/woutersf-marketplace).
