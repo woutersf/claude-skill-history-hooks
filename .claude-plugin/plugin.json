@@ -1,0 +1,9 @@
+{
+  "name": "history-hooks",
+  "description": "Queues every prompt, reply and session end for the claude-history index, so the full word for word history is searchable within seconds. Needs the claude-history binary.",
+  "version": "0.1.0",
+  "author": { "name": "Frederik Wouters", "email": "frederik.wouters@dropsolid.com" },
+  "homepage": "https://github.com/woutersf/claude-skill-history-hooks",
+  "repository": "https://github.com/woutersf/claude-skill-history-hooks",
+  "license": "MIT"
+}
