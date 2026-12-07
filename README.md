@@ -26,3 +26,5 @@ everything you typed, including pasted secrets. Do not share it.
 ## License
 
 MIT
+
+Made by [Frederik Wouters](https://frederikwouters.be/).
